@@ -1,0 +1,21 @@
+{
+  "books": [
+    {
+      "_id": "1",
+      "title": "React Basics",
+      "author": "John Doe",
+      "genre": "Programming",
+      "year": 2023,
+      "status": "Available",
+      "id": "62a8"
+    },
+    {
+      "id": "92d6",
+      "title": "HELLO2",
+      "author": "wedwef",
+      "genre": "wedwe",
+      "year": "12",
+      "status": "Issued"
+    }
+  ]
+}
